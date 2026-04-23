@@ -1,7 +1,7 @@
 const rapLines = [
   "Mera andaaz alag hai Sandeep Dhakar naam mera",
   "Gaon Khera Mangarh aaiyo tu nota ke chham chham",
-  "Ghane dina se tere pache ab tune pehchana",
+  "Ghane dina se tere pache ab tane pehchana",
   "Teri behen pilaye lassi tera bhai bhujhawe daana",
   "Ek dum se aa gaya paisa bade loga se jhuk ree se",
   "aree Aaja mena pharr gate tu suna hai tu zyada udd ree se",
